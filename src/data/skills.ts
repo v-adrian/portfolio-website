@@ -1,5 +1,5 @@
 import type { Skill } from "@/types";
-import { FaCss3, FaJava } from "react-icons/fa6";
+import { FaBrain, FaCode, FaCss3, FaHeart, FaJava, FaRobot } from "react-icons/fa6";
 import {
   SiDjango,
   SiDocker,
@@ -11,9 +11,13 @@ import {
   SiLinux,
   SiMariadb,
   SiMysql,
+  SiPostgresql,
+  SiPostman,
   SiPython,
   SiPytorch,
   SiReact,
+  SiSpring,
+  SiSpringboot,
   SiSqlite,
   SiSvelte,
   SiTailwindcss,
@@ -82,6 +86,18 @@ export const skills: Skill[] = [
     icon: FaJava,
   },
   {
+    id: "skill-20",
+    name: "Spring",
+    category: "Backend",
+    icon: SiSpring,
+  },
+  {
+    id: "skill-21",
+    name: "Spring Boot",
+    category: "Backend",
+    icon: SiSpringboot,
+  },
+  {
     id: "skill-6",
     name: "MySQL",
     category: "Databases",
@@ -94,6 +110,12 @@ export const skills: Skill[] = [
     icon: SiSqlite,
   },
   {
+    id: "skill-22",
+    name: "PostgreSQL",
+    category: "Databases",
+    icon: SiPostgresql,
+  },
+  {
     id: "skill-19",
     name: "MariaDB",
     category: "Databases",
@@ -104,6 +126,30 @@ export const skills: Skill[] = [
     name: "PyTorch",
     category: "AI & Machine Learning",
     icon: SiPytorch,
+  },
+  {
+    id: "skill-24",
+    name: "Lovable",
+    category: "AI & Machine Learning",
+    icon: FaHeart,
+  },
+  {
+    id: "skill-25",
+    name: "Claude",
+    category: "AI & Machine Learning",
+    icon: FaRobot,
+  },
+  {
+    id: "skill-26",
+    name: "OpenCode",
+    category: "AI & Machine Learning",
+    icon: FaCode,
+  },
+  {
+    id: "skill-27",
+    name: "Agentic Development",
+    category: "AI & Machine Learning",
+    icon: FaBrain,
   },
   {
     id: "skill-12",
@@ -134,5 +180,11 @@ export const skills: Skill[] = [
     name: "GitHub Actions",
     category: "DevOps & Tools",
     icon: SiGithubactions,
+  },
+  {
+    id: "skill-23",
+    name: "Postman",
+    category: "DevOps & Tools",
+    icon: SiPostman,
   },
 ];
