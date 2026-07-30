@@ -5,7 +5,7 @@ export const projects: Project[] = [
     id: "proj-1",
     title: "Portfolio Website",
     description:
-      "Built this portfolio website to showcase my skills and experience.",
+      "Built and deployed a responsive personal web portfolio to showcase software engineering skills, experiences, and projects. Implemented CI/CD pipelines utilizing GitHub Actions and Docker for streamlined deployments.",
     techStack: [
       "TypeScript",
       "ReactJS",
@@ -20,10 +20,24 @@ export const projects: Project[] = [
   },
   {
     id: "proj-2",
+    title: "Web Time Tracking System",
+    description:
+      "Built a multi-company employee attendance and leave management system serving 6 companies under SF Group of Companies with real-time PIN-based clock in/out, lateness calculation against configurable schedules, and role-based access for guards, staff, and HR. Achieved automated attendance tracking with day-specific schedule overrides, a two-level leave approval workflow, and an immutable admin audit trail.",
+    techStack: [
+      "Django",
+      "MySQL",
+      "Javascript",
+      "openpyxl",
+    ],
+    githubUrl: "https://github.com/CharlesMataOfficial/Time_Keeping_System",
+    imageUrl: "images/time-tracking.png",
+  },
+  {
+    id: "proj-3",
     title:
       "Crime Hotspot Prediction with Graph Attention Network and K-Means Clustering for Resource Allocation",
     description:
-      "Built a website to assist Davao City police with crime prevention by predicting crime hotspots on a live interactive map based on a trained model with historical data.",
+      "Achieved 0.032 RMSE and 0.023 MAE in predicting crime hotspots on a normalized 0–1 scale, outperforming baseline K-Means alone by ~40%. Developed the user interface with Django HTML templates, Tailwind CSS, and JavaScript, enabling interactive hotspot visualization and filter controls.",
     techStack: [
       "Django",
       "TailwindCSS",
@@ -36,10 +50,10 @@ export const projects: Project[] = [
     imageUrl: "images/crime-hotspot.png",
   },
   {
-    id: "proj-3",
+    id: "proj-4",
     title: "Sentinel",
     description:
-      "Built a criminal face recognition prototype for Davao City checkpoints with ~95% accuracy in matching faces against a watchlist of 10+ persons of interest.",
+      "Built a criminal face recognition prototype for Davao City checkpoints with ~95% accuracy in matching faces against a watchlist of 10+ persons of interest. Assisted in UI development, back end logic, and debugging using Django, Python, and JavaScript, enabling less than 3 second face capture to result time.",
     techStack: [
       "Python",
       "Django",
