@@ -11,9 +11,9 @@ function Hero() {
         sequence={[
           "Software Developer",
           1000,
-          "Software Engineer",
+          "DevOps and Systems Engineer",
           1000,
-          "Full-Stack Developer",
+          "Network Engineer",
           1000,
         ]}
         repeat={Infinity}

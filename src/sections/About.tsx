@@ -4,15 +4,18 @@ function About() {
       <h2 className="font-heading text-lg font-bold">About</h2>
       <div className="space-y-4 text-lg">
         <p>
-          I specialize in full-stack development: React and TypeScript on the
-          frontend, Python and Django on the backend. Built real applications
-          that solve real problems. Experienced with AI/ML integration, from
-          training models to integration.
+          I'm a Computer Science graduate who builds full-stack software and
+          engineers the infrastructure that keeps it fast, secure, and
+          reliable. On the development side, I work with TypeScript, React,
+          Python, Django, and AI/ML integrations; on the infrastructure side, I
+          deploy Dockerized workloads, harden Linux servers, and architect
+          segmented multi-WAN and VLAN networks.
         </p>
         <p>
-          Outside of code, I enjoy gaming and self-improvement. I believe in
-          lifelong learning and strive to be a better version of myself
-          everyday.
+          Outside of client work, I enjoy gaming, self-improvement, and
+          building homelab infrastructure—constantly experimenting with
+          virtualization, firewalls, and automation to become a stronger
+          engineer every day.
         </p>
       </div>
     </section>

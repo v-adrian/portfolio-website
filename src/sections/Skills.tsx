@@ -8,6 +8,8 @@ const CATEGORIES: SkillCategory[] = [
   "Databases",
   "AI & Machine Learning",
   "DevOps & Tools",
+  "Systems & Virtualization",
+  "Networking & Security",
 ];
 
 function Skills() {

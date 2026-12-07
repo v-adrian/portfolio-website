@@ -5,7 +5,11 @@ export type SkillCategory =
   | "Backend"
   | "Databases"
   | "AI & Machine Learning"
-  | "DevOps & Tools";
+  | "DevOps & Tools"
+  | "Systems & Virtualization"
+  | "Networking & Security";
+
+export type ProjectCategory = "Software & AI" | "DevOps & Networking";
 
 export interface Skill {
   id: string;
@@ -28,6 +32,7 @@ export interface Project {
   title: string;
   description: string;
   techStack: string[];
+  categories: ProjectCategory[];
   githubUrl?: string;
   liveUrl?: string;
   imageUrl?: string;
@@ -40,6 +45,12 @@ export interface Education {
   location: string;
   duration: string;
   details?: string[];
+}
+
+export interface Certification {
+  id: string;
+  title: string;
+  issuer: string;
 }
 
 export interface Contact {

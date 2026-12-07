@@ -7,7 +7,9 @@ export const education: Education[] = [
     institution: "Mapua Malayan Colleges Mindanao",
     location: "Davao City, Philippines",
     duration: "September 2021 — May 2025",
-    details: ["1.545 GPA", "Consistent Dean's lister", "President's lister"],
+    details: [
+      "GWA: 1.5435 • Consistent Dean's Lister & President's Lister • INIIC Series Gold",
+    ],
   },
   {
     id: "edu-2",

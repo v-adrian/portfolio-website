@@ -17,7 +17,7 @@ function Experience() {
               </div>
               <p className="text-sm text-right">{item.duration}</p>
             </div>
-            <ul>
+            <ul className="list-disc space-y-1 pl-5">
               {item.description.map((desc, i) => (
                 <li key={i}>{desc}</li>
               ))}

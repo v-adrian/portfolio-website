@@ -7,6 +7,7 @@ const NAV_LINKS = [
   { label: "Skills", href: "#skills" },
   { label: "Projects", href: "#projects" },
   { label: "Education", href: "#education" },
+  { label: "Certifications", href: "#certifications" },
   { label: "Contact", href: "#contact" },
 ] as const;
 
@@ -22,7 +23,7 @@ function Header() {
           </a>
 
           {/* Desktop */}
-          <nav className="hidden space-x-8 sm:flex font-heading font-bold">
+          <nav className="font-heading hidden font-bold whitespace-nowrap sm:flex sm:space-x-3 sm:text-sm md:space-x-5 lg:space-x-8 lg:text-base">
             {NAV_LINKS.map((link) => (
               <a key={link.href} href={link.href}>
                 {link.label}

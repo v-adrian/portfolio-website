@@ -3,14 +3,15 @@ import type { Experience } from "@/types";
 export const experience: Experience[] = [
   {
     id: "exp-1",
-    role: "Freelance",
-    company: "Self-employed",
+    role: "IT Systems, Network & Software Consultant",
+    company: "Self-Employed",
     location: "Polomolok, South Cotabato, Philippines",
     duration: "January 2026 — Present",
     description: [
-      "Built and deployed responsive client websites using React, TypeScript, and TailwindCSS, handling the full lifecycle from requirements to deployment.",
-      "Maintained and extended an existing POS codebase, implementing feature requests and bug fixes.",
-      "Managed client communication end-to-end, including requirements gathering, timeline estimates, progress updates, and demo presentations to ensure alignment and timely delivery.",
+      "Architected and deployed an on-premise dual-WAN network infrastructure using OpenWrt for two companies sharing a unified network, implementing automated ISP failover (Globe/PLDT), physical port isolation between business and residential subnets, and distributed Wi-Fi access points across multiple facilities.",
+      "Provided ongoing IT support and system administration across both companies, troubleshooting system, connectivity, and user issues to keep daily operations reliable.",
+      "Maintained and extended an existing production POS codebase, handling feature requests, bug fixes, and deployments.",
+      "Managed client communication end-to-end across requirements gathering, timeline estimates, progress updates, and demo presentations to ensure alignment and timely delivery.",
     ],
   },
   {

@@ -17,6 +17,9 @@ function Education() {
               </div>
               <p className="text-sm text-right">{item.duration}</p>
             </div>
+            {item.details && (
+              <p className="text-sm text-neutral-600">{item.details.join(" ")}</p>
+            )}
           </div>
         ))}
       </div>

@@ -1,5 +1,19 @@
 import type { Skill } from "@/types";
-import { FaBrain, FaCode, FaCss3, FaHeart, FaJava, FaRobot } from "react-icons/fa6";
+import {
+  FaBan,
+  FaBrain,
+  FaCode,
+  FaCss3,
+  FaFireFlameSimple,
+  FaJava,
+  FaGlobe,
+  FaNetworkWired,
+  FaRobot,
+  FaServer,
+  FaShieldHalved,
+  FaTerminal,
+  FaWindows,
+} from "react-icons/fa6";
 import {
   SiDjango,
   SiDocker,
@@ -11,6 +25,9 @@ import {
   SiLinux,
   SiMariadb,
   SiMysql,
+  SiOpenvpn,
+  SiOpenwrt,
+  SiOpnsense,
   SiPostgresql,
   SiPostman,
   SiPython,
@@ -22,6 +39,7 @@ import {
   SiSvelte,
   SiTailwindcss,
   SiTypescript,
+  SiWireguard,
 } from "react-icons/si";
 
 export const skills: Skill[] = [
@@ -128,12 +146,6 @@ export const skills: Skill[] = [
     icon: SiPytorch,
   },
   {
-    id: "skill-24",
-    name: "Lovable",
-    category: "AI & Machine Learning",
-    icon: FaHeart,
-  },
-  {
     id: "skill-25",
     name: "Claude",
     category: "AI & Machine Learning",
@@ -164,12 +176,6 @@ export const skills: Skill[] = [
     icon: SiGithub,
   },
   {
-    id: "skill-14",
-    name: "Linux",
-    category: "DevOps & Tools",
-    icon: SiLinux,
-  },
-  {
     id: "skill-15",
     name: "Docker",
     category: "DevOps & Tools",
@@ -182,9 +188,99 @@ export const skills: Skill[] = [
     icon: SiGithubactions,
   },
   {
+    id: "skill-14",
+    name: "Linux",
+    category: "DevOps & Tools",
+    icon: SiLinux,
+  },
+  {
     id: "skill-23",
     name: "Postman",
     category: "DevOps & Tools",
     icon: SiPostman,
+  },
+  {
+    id: "skill-28",
+    name: "Linux",
+    category: "Systems & Virtualization",
+    icon: SiLinux,
+  },
+  {
+    id: "skill-29",
+    name: "Windows Server Core",
+    category: "Systems & Virtualization",
+    icon: FaWindows,
+  },
+  {
+    id: "skill-30",
+    name: "Hyper-V",
+    category: "Systems & Virtualization",
+    icon: FaServer,
+  },
+  {
+    id: "skill-31",
+    name: "VPS Hardening",
+    category: "Systems & Virtualization",
+    icon: FaShieldHalved,
+  },
+  {
+    id: "skill-32",
+    name: "UFW",
+    category: "Systems & Virtualization",
+    icon: FaFireFlameSimple,
+  },
+  {
+    id: "skill-33",
+    name: "fail2ban",
+    category: "Systems & Virtualization",
+    icon: FaBan,
+  },
+  {
+    id: "skill-34",
+    name: "SSH",
+    category: "Systems & Virtualization",
+    icon: FaTerminal,
+  },
+  {
+    id: "skill-35",
+    name: "OpenWrt",
+    category: "Networking & Security",
+    icon: SiOpenwrt,
+  },
+  {
+    id: "skill-36",
+    name: "OPNsense",
+    category: "Networking & Security",
+    icon: SiOpnsense,
+  },
+  {
+    id: "skill-37",
+    name: "802.1Q VLANs",
+    category: "Networking & Security",
+    icon: FaNetworkWired,
+  },
+  {
+    id: "skill-38",
+    name: "Multi-WAN",
+    category: "Networking & Security",
+    icon: FaGlobe,
+  },
+  {
+    id: "skill-39",
+    name: "WireGuard",
+    category: "Networking & Security",
+    icon: SiWireguard,
+  },
+  {
+    id: "skill-40",
+    name: "OpenVPN",
+    category: "Networking & Security",
+    icon: SiOpenvpn,
+  },
+  {
+    id: "skill-41",
+    name: "Firewalls",
+    category: "Networking & Security",
+    icon: FaShieldHalved,
   },
 ];
